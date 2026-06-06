@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Kid Safety Screen Guardian",
+  "version": "0.1.0",
+  "description": "Captures visible page signals and applies safety gateway decisions.",
+  "permissions": ["activeTab", "tabs", "scripting"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*", "<all_urls>"],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "exclude_matches": [
+        "http://127.0.0.1/*",
+        "http://localhost/*",
+        "chrome://*/*",
+        "chrome-extension://*/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Screen Guardian"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kid Safety Screen Guardian Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Kid Safety Screen Guardian</h1>
+        <button id="refresh" type="button">Refresh</button>
+      </header>
+      <section id="status" class="status">Loading gateway status...</section>
+      <section>
+        <h2>Recent Safety Events</h2>
+        <div id="events" class="events"></div>
+      </section>
+      <section>
+        <h2>Family Policy</h2>
+        <div id="policy" class="policy-state">Loading policy...</div>
+        <div class="policy-controls">
+          <div class="control-group">
+            <label>Trusted domain</label>
+            <input id="trusted-input" type="text" placeholder="khanacademy.org" />
+            <button id="add-trusted">Allow</button>
+          </div>
+          <div class="control-group">
+            <label>Restricted domain</label>
+            <input id="restricted-input" type="text" placeholder="example.com" />
+            <button id="add-restricted">Block domain</button>
+          </div>
+          <div class="control-group">
+            <label>Blocked topic</label>
+            <input id="topic-input" type="text" placeholder="violence" />
+            <button id="add-topic">Block topic</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

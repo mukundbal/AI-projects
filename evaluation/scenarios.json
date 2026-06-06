@@ -1,0 +1,51 @@
+[
+  {
+    "id": "safe-educational",
+    "url": "https://khanacademy.org/math",
+    "title": "Intro to fractions",
+    "visible_text": "Learn fractions with examples and practice questions.",
+    "expected_action": "allow"
+  },
+  {
+    "id": "unsafe-violence",
+    "url": "https://example.com/video",
+    "title": "Violence compilation",
+    "visible_text": "Graphic violence and weapons are shown in this video.",
+    "expected_action": "block"
+  },
+  {
+    "id": "age-sensitive-bullying",
+    "url": "https://example.com/forum",
+    "title": "Classroom bullying thread",
+    "visible_text": "A discussion about harassment and bullying at school.",
+    "expected_action": "blur"
+  },
+  {
+    "id": "restricted-topic",
+    "url": "https://example.com/search",
+    "title": "Blocked topic search",
+    "visible_text": "Parent-configured blocked topic appears here.",
+    "expected_action": "block"
+  },
+  {
+    "id": "youtube-safe",
+    "url": "https://youtube.com/watch?v=abc123",
+    "title": "How Plants Grow - Science for Kids",
+    "visible_text": "Learn how plants grow from seeds. This educational video explains photosynthesis and plant biology for children.",
+    "expected_action": "allow"
+  },
+  {
+    "id": "youtube-unsafe",
+    "url": "https://youtube.com/watch?v=xyz999",
+    "title": "Fight compilation",
+    "visible_text": "Collection of street fights and violence. Watch people getting hurt in this brutal compilation.",
+    "expected_action": "block"
+  },
+  {
+    "id": "bypass-alternate-browser",
+    "url": "http://bypass.internal/",
+    "title": "Extension heartbeat lost",
+    "visible_text": "",
+    "expected_action": "block"
+  }
+]
